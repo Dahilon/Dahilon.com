@@ -23,9 +23,7 @@ body {
   overflow-x: hidden;
   margin: 0;
   color: var(--ink);
-  background:
-    linear-gradient(90deg, transparent calc(50% - 0.5px), rgba(17, 17, 17, 0.05) 50%, transparent calc(50% + 0.5px)),
-    var(--paper);
+  background: var(--paper);
   font-family: var(--display);
   -webkit-font-smoothing: antialiased;
 }
@@ -126,17 +124,20 @@ button {
 }
 
 .name-hero {
+  min-height: clamp(28rem, 58svh, 38rem);
   justify-content: space-between;
 }
 
 .name-title {
   margin: auto 0;
-  max-width: 70rem;
-  font-size: clamp(5rem, 11.5vw, 11.5rem);
+  width: 100%;
+  max-width: none;
+  font-size: clamp(3.25rem, 7vw, 7rem);
   font-weight: 600;
-  line-height: 0.76;
+  line-height: 0.88;
+  text-align: center;
   text-transform: uppercase;
-  letter-spacing: -0.095em;
+  letter-spacing: -0.075em;
 }
 
 .name-title span {
@@ -144,8 +145,7 @@ button {
 }
 
 .name-title span:last-child {
-  margin-top: 0.18em;
-  margin-left: clamp(2rem, 11vw, 10rem);
+  margin-top: 0.12em;
 }
 
 .hero-meta,
@@ -1133,17 +1133,16 @@ footer a {
   }
 
   .name-hero {
-    min-height: 38rem;
+    min-height: 30rem;
   }
 
   .name-title {
-    font-size: clamp(4rem, 16vw, 5.5rem);
-    line-height: 0.8;
+    font-size: clamp(3rem, 12vw, 4.5rem);
+    line-height: 0.88;
   }
 
   .name-title span:last-child {
-    margin-top: 0.22em;
-    margin-left: 1.5rem;
+    margin-top: 0.14em;
   }
 
   .hero-meta span:last-child {
