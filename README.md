@@ -1,6 +1,6 @@
-# Dahilon Mohammed — Personal website
+# Dahilon Mohammed Personal Website
 
-A simple, responsive black-and-white portfolio made with plain HTML, CSS, and JavaScript.
+A simple, responsive black and white portfolio made with plain HTML, CSS, and JavaScript.
 
 ## Preview locally
 
