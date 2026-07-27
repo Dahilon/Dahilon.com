@@ -17,6 +17,5 @@ All page content is in `index.html`. Before publishing, replace:
 - The intro, about text, and location
 - Project descriptions when new work ships
 - Contact or social links if they change
-- `assets/Dahilon_Mohammed_Resume.pdf` when the résumé is updated
 
 No build step or dependencies are required.

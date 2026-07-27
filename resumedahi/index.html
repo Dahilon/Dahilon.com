@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
+    <meta name="theme-color" content="#f2f1ec" />
+    <title>Private document</title>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f2f1ec;
+        color: #101010;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+      }
+
+      header {
+        min-height: 64px;
+        padding: 16px clamp(18px, 4vw, 56px);
+        border-bottom: 1px solid #101010;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+      }
+
+      p {
+        margin: 0;
+        font-size: 12px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      a {
+        color: inherit;
+        font-size: 12px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      iframe {
+        display: block;
+        width: 100%;
+        height: calc(100vh - 65px);
+        border: 0;
+        background: #fff;
+      }
+
+      @media (max-width: 600px) {
+        header {
+          align-items: flex-start;
+          flex-direction: column;
+          gap: 8px;
+        }
+
+        iframe {
+          height: calc(100vh - 91px);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <p>Shared privately</p>
+      <a href="document.pdf" target="_blank" rel="noreferrer">Open PDF ↗</a>
+    </header>
+    <iframe src="document.pdf" title="Résumé"></iframe>
+  </body>
+</html>
