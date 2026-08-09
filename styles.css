@@ -117,14 +117,14 @@ button {
 
 .hero {
   display: flex;
-  min-height: max(46rem, 100svh);
+  min-height: max(40rem, 90svh);
   flex-direction: column;
   justify-content: space-between;
-  padding: 7rem var(--pad) 2rem;
+  padding: 6rem var(--pad) 1.5rem;
 }
 
 .name-hero {
-  min-height: clamp(28rem, 58svh, 38rem);
+  min-height: clamp(24rem, 52svh, 34rem);
   justify-content: space-between;
 }
 
@@ -132,7 +132,7 @@ button {
   margin: auto 0;
   width: 100%;
   max-width: none;
-  font-size: clamp(3.25rem, 7vw, 7rem);
+  font-size: clamp(2.9rem, 6.2vw, 6.2rem);
   font-weight: 600;
   line-height: 0.88;
   text-align: center;
@@ -261,7 +261,7 @@ button {
 
 .section-grid {
   display: grid;
-  grid-template-columns: minmax(9rem, 19%) 1fr;
+  grid-template-columns: minmax(8rem, 16%) 1fr;
   border-bottom: 1px solid var(--ink);
 }
 
@@ -269,7 +269,7 @@ button {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: 4.5rem var(--pad);
+  padding: 3.75rem var(--pad);
   border-right: 1px solid var(--line);
   font: 0.68rem var(--mono);
   text-transform: uppercase;
@@ -278,13 +278,13 @@ button {
 
 .about-content,
 .work-content {
-  padding: 4.5rem var(--pad) 6.5rem;
+  padding: 3.75rem var(--pad) 5.25rem;
 }
 
 .statement {
   max-width: 64rem;
-  margin: 0 0 7rem;
-  font-size: clamp(2.65rem, 5.8vw, 6.35rem);
+  margin: 0 0 5rem;
+  font-size: clamp(2.35rem, 5vw, 5.4rem);
   font-weight: 500;
   line-height: 0.98;
   letter-spacing: -0.065em;
@@ -300,15 +300,15 @@ button {
 
 .about-details {
   display: grid;
-  grid-template-columns: 1.3fr 1fr;
-  gap: clamp(3rem, 8vw, 9rem);
+  grid-template-columns: 1.15fr 0.95fr;
+  gap: clamp(2.25rem, 6vw, 6rem);
   align-items: start;
 }
 
 .about-details > p {
   max-width: 39rem;
   margin: 0;
-  font-size: clamp(1.15rem, 1.75vw, 1.65rem);
+  font-size: clamp(1.05rem, 1.45vw, 1.35rem);
   line-height: 1.5;
   letter-spacing: -0.025em;
 }
@@ -360,12 +360,12 @@ button {
   display: flex;
   align-items: end;
   justify-content: space-between;
-  margin-bottom: 5rem;
+  margin-bottom: 3.5rem;
 }
 
 .section-heading h2 {
   margin: 0;
-  font-size: clamp(3.2rem, 7vw, 7.5rem);
+  font-size: clamp(2.85rem, 6vw, 6.2rem);
   font-weight: 500;
   line-height: 0.88;
   letter-spacing: -0.075em;
@@ -384,10 +384,10 @@ button {
 
 .project > a {
   display: grid;
-  grid-template-columns: 3.5rem minmax(12rem, 30%) 1fr auto;
+  grid-template-columns: 3.25rem minmax(11rem, 28%) 1fr auto;
   gap: clamp(1.25rem, 3vw, 3rem);
   align-items: center;
-  padding: 1.25rem 0;
+  padding: 1rem 0;
 }
 
 .project-number {
@@ -528,7 +528,7 @@ button {
 }
 
 .thoughts-content {
-  padding: 4.5rem var(--pad) 6.5rem;
+  padding: 3.75rem var(--pad) 5.25rem;
 }
 
 .thought-card {
@@ -541,7 +541,7 @@ button {
   grid-template-columns: 9rem 1fr auto;
   gap: clamp(2rem, 5vw, 6rem);
   align-items: start;
-  padding: 2rem 0 2.25rem;
+  padding: 1.5rem 0 1.75rem;
 }
 
 .thought-meta {
@@ -616,7 +616,7 @@ button {
 }
 
 .contact-main em {
-  color: var(--ink);
+  font-size: clamp(3rem, 5.4vw, 5.8rem);
   font-family: Georgia, serif;
   font-weight: 400;
   -webkit-text-stroke: 1.25px var(--paper);
