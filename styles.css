@@ -990,10 +990,11 @@ footer a {
 
 .article-end p {
   margin: 0;
-  font-size: 0.95rem;
-  font-weight: 400;
+  font-size: 0.7rem;
+  font-weight: 300;
   letter-spacing: 0.02em;
   text-transform: none;
+  color: var(--muted);
 }
 
 .article-end a {
@@ -1373,8 +1374,9 @@ footer a {
 
   .article-end p {
     margin-bottom: 1rem;
-    font-size: 0.95rem;
+    font-size: 0.7rem;
     text-transform: none;
+    color: var(--muted);
   }
 
   .article-site-footer {
