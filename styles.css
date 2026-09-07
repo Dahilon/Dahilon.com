@@ -308,7 +308,7 @@ button {
 .about-details > p {
   max-width: 39rem;
   margin: 0;
-  font-size: clamp(1.15rem, 1.75vw, 1.65rem);
+  font-size: clamp(1rem, 1.45vw, 1.35rem);
   line-height: 1.5;
   letter-spacing: -0.025em;
 }
