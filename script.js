@@ -1,6 +1,36 @@
 const menuButton = document.querySelector(".menu-button");
 const mobileMenu = document.querySelector(".mobile-menu");
 const menuLinks = mobileMenu.querySelectorAll("a");
+const themeToggle = document.querySelector("[data-theme-toggle]");
+const themeLabel = document.querySelector("[data-theme-label]");
+
+function setTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  const isDark = theme === "dark";
+  themeToggle.setAttribute("aria-pressed", String(isDark));
+  themeLabel.textContent = isDark ? "Light mode" : "Dark mode";
+
+  try {
+    localStorage.setItem("theme", theme);
+  } catch (error) {
+    // The theme still works when browser storage is unavailable.
+  }
+}
+
+let savedTheme = null;
+
+try {
+  savedTheme = localStorage.getItem("theme");
+} catch (error) {
+  // Use light mode when browser storage is unavailable.
+}
+
+setTheme(savedTheme === "dark" ? "dark" : "light");
+
+themeToggle.addEventListener("click", () => {
+  const nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  setTheme(nextTheme);
+});
 
 function closeMenu() {
   menuButton.setAttribute("aria-expanded", "false");

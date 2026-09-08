@@ -5,9 +5,22 @@
   --ink: #111111;
   --muted: #8f8f89;
   --line: rgba(17, 17, 17, 0.22);
+  --panel: #deddd7;
+  --panel-alt: #d8d7d1;
+  --panel-third: #cecdc7;
   --pad: clamp(1.25rem, 3.2vw, 3.5rem);
   --display: "Manrope", Arial, sans-serif;
   --mono: "DM Mono", monospace;
+}
+
+[data-theme="dark"] {
+  --paper: #111111;
+  --ink: #f2f1ec;
+  --muted: #92928b;
+  --line: rgba(242, 241, 236, 0.22);
+  --panel: #252522;
+  --panel-alt: #2d2d29;
+  --panel-third: #363631;
 }
 
 * {
@@ -86,6 +99,34 @@ button {
   letter-spacing: 0.08em;
 }
 
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  font: 0.66rem var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.theme-toggle-dot {
+  display: block;
+  width: 0.7rem;
+  height: 0.7rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  background: var(--ink);
+  transition: background 200ms ease;
+}
+
+[data-theme="dark"] .theme-toggle-dot {
+  background: var(--paper);
+}
+
 .desktop-nav a,
 .mobile-menu a {
   position: relative;
@@ -132,7 +173,7 @@ button {
   margin: auto 0;
   width: 100%;
   max-width: none;
-  font-size: clamp(3.25rem, 7vw, 7rem);
+  font-size: clamp(3rem, 6.2vw, 6.2rem);
   font-weight: 600;
   line-height: 0.88;
   text-align: center;
@@ -365,7 +406,7 @@ button {
 
 .section-heading h2 {
   margin: 0;
-  font-size: clamp(3.2rem, 7vw, 7.5rem);
+  font-size: clamp(2.9rem, 6.2vw, 6.6rem);
   font-weight: 500;
   line-height: 0.88;
   letter-spacing: -0.075em;
@@ -400,7 +441,7 @@ button {
   position: relative;
   overflow: hidden;
   aspect-ratio: 16 / 10;
-  background: #deddd7;
+  background: var(--panel);
   transition: transform 450ms cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
@@ -412,6 +453,14 @@ button {
   display: grid;
   background: var(--ink);
   place-items: center;
+}
+
+[data-theme="dark"] .visual-one {
+  background: var(--paper);
+}
+
+[data-theme="dark"] .project-mark {
+  color: var(--ink);
 }
 
 .project-mark {
@@ -442,7 +491,7 @@ button {
   display: grid;
   background:
     radial-gradient(circle at 20% 20%, rgba(17, 17, 17, 0.22) 0 1px, transparent 1.5px) 0 0 / 8px 8px,
-    #d8d7d1;
+    var(--panel-alt);
   place-items: center;
 }
 
@@ -469,7 +518,7 @@ button {
 }
 
 .visual-three {
-  background: #cecdc7;
+  background: var(--panel-third);
 }
 
 .cg-grid {
@@ -491,7 +540,7 @@ button {
 
 .project-info h3 {
   margin: 0 0 0.55rem;
-  font-size: clamp(1.7rem, 3.2vw, 3.5rem);
+  font-size: clamp(1.55rem, 2.8vw, 3rem);
   font-weight: 500;
   line-height: 1;
   letter-spacing: -0.055em;
@@ -561,7 +610,7 @@ button {
 .thought-copy h3 {
   max-width: 50rem;
   margin: 0 0 1.2rem;
-  font-size: clamp(2.25rem, 5vw, 5.5rem);
+  font-size: clamp(2.05rem, 4.4vw, 4.8rem);
   font-weight: 500;
   line-height: 0.95;
   letter-spacing: -0.065em;
@@ -609,7 +658,7 @@ button {
 
 .contact-main h2 {
   margin: 0 0 4rem;
-  font-size: clamp(4rem, 10.5vw, 11rem);
+  font-size: clamp(3.6rem, 9.2vw, 9.8rem);
   font-weight: 500;
   line-height: 0.82;
   letter-spacing: -0.08em;
@@ -1139,7 +1188,7 @@ footer a {
   }
 
   .name-title {
-    font-size: clamp(3rem, 12vw, 4.5rem);
+    font-size: clamp(2.8rem, 10.5vw, 4rem);
     line-height: 0.88;
   }
 
@@ -1273,7 +1322,7 @@ footer a {
   }
 
   .contact-main h2 {
-    font-size: clamp(4rem, 18vw, 7rem);
+    font-size: clamp(3.6rem, 16vw, 6.3rem);
   }
 
   footer {
