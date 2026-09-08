@@ -25,7 +25,7 @@ try {
   // Use light mode when browser storage is unavailable.
 }
 
-setTheme(savedTheme === "dark" ? "dark" : "light");
+setTheme(savedTheme === "light" ? "light" : "dark");
 
 themeToggle.addEventListener("click", () => {
   const nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
